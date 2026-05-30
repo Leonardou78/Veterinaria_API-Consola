@@ -1,0 +1,15 @@
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\bin\Debug\net10.0\VeterinariaConsola.exe
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\bin\Debug\net10.0\VeterinariaConsola.deps.json
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\bin\Debug\net10.0\VeterinariaConsola.runtimeconfig.json
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\bin\Debug\net10.0\VeterinariaConsola.dll
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\bin\Debug\net10.0\VeterinariaConsola.pdb
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.sourcelink.json
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.dll
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\refint\VeterinariaConsola.dll
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.pdb
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\VeterinariaConsola.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Veterinaria_API\VeterinariaConsola\obj\Debug\net10.0\ref\VeterinariaConsola.dll
